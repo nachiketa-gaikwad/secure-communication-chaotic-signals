@@ -1,0 +1,3 @@
+identical end 40.0 ms tx pp 0.49 V | tx-rx corr 1.000 | line=-(m+tx) err 0.0000 | out pp 0.082 | best corr(out,msg) 0.361
+mismatch1pct end 40.0 ms tx pp 0.49 V | tx-rx corr -0.037 | line=-(m+tx) err 0.0000 | out pp 0.073 | best corr(out,msg) 0.495
+ic_differs end 40.0 ms tx pp 0.49 V | tx-rx corr 0.997 | line=-(m+tx) err 0.0000 | out pp 0.082 | best corr(out,msg) 0.361
